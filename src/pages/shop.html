@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shop premium lingerie, sleepwear, shapewear, and lounge essentials with curated filters and elevated product cards." />
+    <meta name="theme-color" content="#8d1f4a" />
+    <link rel="icon" type="image/png" href="../assets/img/logo.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <title>FitFlair Shop | Premium Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/site-data.js" defer></script>
+    <script src="../js/layout.js" defer></script>
+    <script src="../js/app.js" defer></script>
+    <script src="../js/api.js" defer></script>
+  </head>
+  <body data-page-key="shop">
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <div class="hero-shell">
+            <div>
+              <p class="eyebrow">Shop the full edit</p>
+              <h1>Elevated essentials for every layer of the day.</h1>
+              <p>
+                Explore lingerie, lounge, sleep, shapewear, and statement sets through a premium storefront designed for fit-led discovery.
+              </p>
+              <div class="metrics" style="margin-top: 2rem">
+                <div class="metric-card">
+                  <strong>180+</strong>
+                  Seasonal products live now.
+                </div>
+                <div class="metric-card">
+                  <strong>7</strong>
+                  Signature fit families.
+                </div>
+                <div class="metric-card">
+                  <strong>24/7</strong>
+                  Styling concierge availability.
+                </div>
+              </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80" alt="FitFlair shop hero" />
+          </div>
+          <div class="filter-bar" data-chip-group>
+            <button class="filter-chip is-active" type="button" data-filter-chip>All</button>
+            <button class="filter-chip" type="button" data-filter-chip>Bras</button>
+            <button class="filter-chip" type="button" data-filter-chip>Sleepwear</button>
+            <button class="filter-chip" type="button" data-filter-chip>Shapewear</button>
+            <button class="filter-chip" type="button" data-filter-chip>Lounge</button>
+            <select aria-label="Sort products">
+              <option>Sort: Featured</option>
+              <option>Price: Low to high</option>
+              <option>Price: High to low</option>
+              <option>Newest first</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 10px">
+        <div class="container">
+          <div id="live-store-feed" class="shop-grid">
+            <!-- Live Products Loaded Here -->
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+

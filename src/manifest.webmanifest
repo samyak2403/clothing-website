@@ -1,0 +1,18 @@
+﻿{
+  "name": "FitFlair Premium Storefront",
+  "short_name": "FitFlair",
+  "description": "Premium multi-page intimates storefront experience.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f5eee8",
+  "theme_color": "#8d1f4a",
+  "icons": [
+    {
+      "src": "/assets/img/logo.png",
+      "sizes": "1536x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+

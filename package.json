@@ -1,0 +1,11 @@
+﻿{
+  "name": "fitflair-premium-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FitFlair-inspired premium multi-page storefront.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "package": "powershell -ExecutionPolicy Bypass -File scripts/package.ps1"
+  }
+}
+

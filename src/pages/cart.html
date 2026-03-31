@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Review your bag with clear pricing, quantity controls, and a calm premium checkout summary experience." />
+    <meta name="theme-color" content="#8d1f4a" />
+    <link rel="icon" type="image/png" href="../assets/img/logo.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <title>FitFlair Cart | Premium Checkout Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script src="../js/site-data.js" defer></script>
+    <script src="../js/layout.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </head>
+  <body data-page-key="cart">
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <div class="hero-shell">
+            <div>
+              <p class="eyebrow">Your bag</p>
+              <h1>Premium checkout, designed to stay calm and clear.</h1>
+              <p>
+                Review your selections, apply a coupon code, and complete checkout with confidence. Every order includes premium packaging and free shipping above Rs.1,499.
+              </p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=80" alt="Cart hero image" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 10px">
+        <div class="container cart-layout">
+          <div class="cart-table">
+            <article class="cart-item">
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Air Mesh Lift Bra in cart" />
+              <div>
+                <h3>Air Mesh Lift Bra</h3>
+                <p class="meta">Color: Berry Plum | Size: 34C</p>
+                <p class="meta">Wire-free support with mesh contour cups and satin straps.</p>
+                <div class="quantity-row" data-quantity>
+                  <button class="qty-btn" type="button" data-qty-minus>-</button>
+                  <span class="qty-value" data-qty-value>1</span>
+                  <button class="qty-btn" type="button" data-qty-plus>+</button>
+                </div>
+              </div>
+              <div class="price">Rs.1,899</div>
+            </article>
+
+            <article class="cart-item">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Rose Satin Night Set in cart" />
+              <div>
+                <h3>Rose Satin Night Set</h3>
+                <p class="meta">Color: Dusty Rose | Size: M</p>
+                <p class="meta">Fluid shirt and short set with polished piping and soft sheen.</p>
+                <div class="quantity-row" data-quantity>
+                  <button class="qty-btn" type="button" data-qty-minus>-</button>
+                  <span class="qty-value" data-qty-value>1</span>
+                  <button class="qty-btn" type="button" data-qty-plus>+</button>
+                </div>
+              </div>
+              <div class="price">Rs.2,499</div>
+            </article>
+          </div>
+
+          <aside class="cart-panel">
+            <p class="eyebrow">Order summary</p>
+            <h3>Ready for checkout</h3>
+            <p>Premium packaging, fit support, and fast shipping are included with every FitFlair order.</p>
+            <div class="coupon-row">
+              <input type="text" placeholder="Coupon code" aria-label="Coupon code" />
+              <button class="btn-secondary" type="button">Apply</button>
+            </div>
+            <div class="summary-list">
+              <div class="summary-row"><span>Subtotal</span><strong>Rs.4,398</strong></div>
+              <div class="summary-row"><span>Shipping</span><strong>Free</strong></div>
+              <div class="summary-row"><span>Packaging</span><strong>Included</strong></div>
+              <div class="summary-row total"><span>Total</span><strong>Rs.4,398</strong></div>
+            </div>
+            <button class="btn" type="button" data-toast-button style="width: 100%">Proceed to Checkout</button>
+            <p class="mini-note">Secure payment. Free shipping above Rs.1,499.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
